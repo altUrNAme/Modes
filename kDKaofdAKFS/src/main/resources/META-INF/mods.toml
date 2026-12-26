@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="exrust"
+version="1.0"
+displayName="eXplosive Rust"
